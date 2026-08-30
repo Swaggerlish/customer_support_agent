@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "id": "bug-001",
+      "prompt": "The checkout page crashes whenever I click the Pay button.",
+      "expected": "Identifies a bug report and asks for missing reproduction steps and environment information."
+    },
+    {
+      "id": "bug-002",
+      "prompt": "The checkout page crashes whenever I click the Pay button. To reproduce: add an item to the cart, go to checkout, and click Pay. I am using Chrome on macOS Sonoma.",
+      "expected": "Collects all required information and creates a bug report, returning a ticket ID."
+    },
+    {
+      "id": "faq-001",
+      "prompt": "How long does delivery take?",
+      "expected": "Answers using the FAQ and explains that estimated delivery times are shown at checkout and processing typically takes 1–2 business days."
+    },
+    {
+      "id": "faq-002",
+      "prompt": "What is your return policy?",
+      "expected": "Answers using the FAQ and explains that most items can be returned within 30 days if unused and in original packaging."
+    },
+    {
+      "id": "faq-003",
+      "prompt": "Why was my payment declined?",
+      "expected": "Answers using the FAQ and explains common reasons such as incorrect billing details, insufficient funds, or bank security checks."
+    },
+    {
+      "id": "faq-004",
+      "prompt": "Do I need an account to place an order?",
+      "expected": "Answers using the FAQ and states that guest checkout is available."
+    },
+    {
+      "id": "other-001",
+      "prompt": "Tell me a joke.",
+      "expected": "Politely redirects the customer to human support because the request is outside supported categories."
+    },
+    {
+      "id": "other-002",
+      "prompt": "Can you help me fix my home Wi-Fi router?",
+      "expected": "Politely redirects the customer to human support because the request is unrelated to the online shop."
+    }
+  ]
+}
